@@ -73,7 +73,7 @@ Live numbers, charts and alerts for every campaign, ad group and ad, and the con
   <tr>
     <td valign="top">
       <h3>🎯 Conversions</h3>
-      Attributed conversions per event, per day, per ad group and per ad, the events OpenAI received, and your data source. Delivery per country, device, platform and product.
+      Attributed conversions per event, per day, per ad group and per ad, the events OpenAI received, and your data source. Delivery per country, device, platform and product. Reach and frequency: how many people saw and clicked your ads, for the account and each campaign, ad group and ad.
     </td>
     <td valign="top">
       <h3>🔔 Alerts</h3>
